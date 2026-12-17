@@ -27,7 +27,7 @@ To check your own locations, edit the `SITES` list at the top of `alerts.py`.
 ## Example output
 
 ![Terminal output](output.png) 
-![Terminal output](py_script_image.png) 
+![Terminal output](py_script_image1.png) 
 
 ## What I learned
 
